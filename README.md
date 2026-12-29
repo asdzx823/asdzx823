@@ -1,4 +1,4 @@
-<div align="center">
+[<div align="center">
 
 # Nexora
 
@@ -149,3 +149,4 @@ I design and ship end-to-end software across **frontend interfaces**, **backend 
 <div align="center">
   <sub>Built with care by <strong>Nexora</strong> · Explore more at <a href="https://github.com/asdzx823?tab=repositories">github.com/asdzx823</a></sub>
 </div>
+](https://github.com/asdzx823/asdzx823/edit/main/README.md)
